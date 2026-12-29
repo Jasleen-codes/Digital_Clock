@@ -47,10 +47,9 @@ Digital_Clock/
 
 4. Enjoy your live Digital Clock!
 
-##  Preview
+## 📸 Preview
 
-The application displays the current time and date in a clean, dark-themed interface.
-![Digital Clock Preview](images\digital-clock.png)
+![Digital Clock Preview](./images/digital-clock.png)
 )
 ## Learning Outcomes
 
