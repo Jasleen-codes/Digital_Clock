@@ -50,7 +50,7 @@ Digital_Clock/
 ##  Preview
 
 The application displays the current time and date in a clean, dark-themed interface.
-
+![Digital Clock Preview](images/digital-clock.png)
 ## Learning Outcomes
 
 Through this project, I practised:
