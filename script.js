@@ -1,3 +1,5 @@
+function updateClock() {
+    
 const now = new Date();
 console.log(now);
 console.log(now.getHours());
@@ -30,5 +32,18 @@ console.log(seconds);
 console.log(ampm);
 
 const timeString = `${hours}:${minutes}:${seconds} ${ampm}`;
+document.getElementById("clock").textContent = timeString;
 
 console.log(timeString);
+
+const dateString = now.toLocaleDateString("en-IN", {
+    weekday: "long",
+    day: "numeric",
+    month: "long",
+    year: "numeric"
+});
+
+document.getElementById("date").textContent = dateString;
+}
+updateClock();
+setInterval(updateClock, 1000);
